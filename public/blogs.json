@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction to React Router",
+    "date": "July 20, 2025",
+    "description": "React Router is the standard routing library for React. It enables navigation without full page reloads.",
+    "link": "#",
+    "icon": "🔗"
+  },
+  {
+    "id": 2,
+    "title": "Understanding React useState & useEffect",
+    "date": "July 15, 2025",
+    "description": "These hooks are essential for adding interactivity and side effects in React applications.",
+    "link": "#",
+    "icon": "⚛️"
+  },
+  {
+    "id": 3,
+    "title": "Styling in React with Tailwind CSS",
+    "date": "July 10, 2025",
+    "description": "Tailwind CSS pairs beautifully with React. Learn how utility-first classes simplify styling.",
+    "link": "#",
+    "icon": "🎨"
+  },
+  {
+    "id": 4,
+    "title": "JavaScript ES6 Features You Should Know",
+    "date": "July 8, 2025",
+    "description": "Explore modern JavaScript features like let/const, arrow functions, template literals, and more.",
+    "link": "#",
+    "icon": "🧩"
+  },
+  {
+    "id": 5,
+    "title": "Building Responsive Layouts with CSS Grid",
+    "date": "July 5, 2025",
+    "description": "CSS Grid provides powerful layout capabilities. Learn to build complex, responsive layouts easily.",
+    "link": "#",
+    "icon": "🧱"
+  },
+  {
+    "id": 6,
+    "title": "What is Flexbox and How to Use It",
+    "date": "July 3, 2025",
+    "description": "Flexbox is a one-dimensional layout method for laying out items in rows or columns.",
+    "link": "#",
+    "icon": "🌀"
+  },
+  {
+    "id": 7,
+    "title": "Connecting Frontend with REST APIs",
+    "date": "June 30, 2025",
+    "description": "Learn how to use fetch and axios to make API calls from your frontend application.",
+    "link": "#",
+    "icon": "🔌"
+  },
+  {
+    "id": 8,
+    "title": "npm vs Yarn: Which One to Use?",
+    "date": "June 28, 2025",
+    "description": "Understand the differences and use-cases for npm and Yarn as JavaScript package managers.",
+    "link": "#",
+    "icon": "📦"
+  },
+  {
+    "id": 9,
+    "title": "Deploying a React App on Vercel",
+    "date": "June 25, 2025",
+    "description": "Step-by-step guide to deploying your React application to Vercel’s cloud platform.",
+    "link": "#",
+    "icon": "🚀"
+  },
+  {
+    "id": 10,
+    "title": "Structuring Large React Projects",
+    "date": "June 22, 2025",
+    "description": "Proper project structure improves maintainability and scalability of React apps.",
+    "link": "#",
+    "icon": "📁"
+  },
+  {
+    "id": 11,
+    "title": "Creating Responsive Navbars with Tailwind CSS",
+    "date": "June 20, 2025",
+    "description": "Build mobile-friendly and responsive navigation bars with Tailwind utility classes.",
+    "link": "#",
+    "icon": "🌐"
+  },
+  {
+    "id": 12,
+    "title": "JavaScript Closures Explained",
+    "date": "June 18, 2025",
+    "description": "Closures are a fundamental concept in JavaScript. Understand how and why they work.",
+    "link": "#",
+    "icon": "🧮"
+  },
+  {
+    "id": 13,
+    "title": "Introduction to JSON Web Tokens (JWT)",
+    "date": "June 15, 2025",
+    "description": "JWTs are used for securely transmitting information between parties as JSON objects.",
+    "link": "#",
+    "icon": "🔐"
+  },
+  {
+    "id": 14,
+    "title": "Getting Started with Node.js and Express",
+    "date": "June 13, 2025",
+    "description": "Build your first backend API using Express, a fast Node.js web framework.",
+    "link": "#",
+    "icon": "⚙️"
+  },
+  {
+    "id": 15,
+    "title": "HTML5 Semantic Elements You Should Use",
+    "date": "June 10, 2025",
+    "description": "Use semantic HTML elements like <article>, <section>, and <aside> for better structure and accessibility.",
+    "link": "#",
+    "icon": "🧾"
+  },
+  {
+    "id": 16,
+    "title": "Building Charts in React with Chart.js",
+    "date": "June 7, 2025",
+    "description": "Visualize your data with beautiful charts using the Chart.js library in React.",
+    "link": "#",
+    "icon": "📊"
+  },
+  {
+    "id": 17,
+    "title": "Creating Custom React Hooks",
+    "date": "June 5, 2025",
+    "description": "Learn how to extract logic from components and reuse it using custom hooks.",
+    "link": "#",
+    "icon": "🪝"
+  },
+  {
+    "id": 18,
+    "title": "Using LocalStorage in JavaScript",
+    "date": "June 3, 2025",
+    "description": "Persist user data in the browser with the Web Storage API.",
+    "link": "#",
+    "icon": "🗂"
+  },
+  {
+    "id": 19,
+    "title": "Understanding the Virtual DOM in React",
+    "date": "June 1, 2025",
+    "description": "Learn how React’s virtual DOM improves performance and rendering.",
+    "link": "#",
+    "icon": "💡"
+  },
+  {
+    "id": 20,
+    "title": "Vite vs Webpack: Build Tools Compared",
+    "date": "May 29, 2025",
+    "description": "Vite offers blazing fast dev experience. Compare it with Webpack’s traditional bundling.",
+    "link": "#",
+    "icon": "📦"
+  },
+  {
+    "id": 21,
+    "title": "Mastering DevTools for Debugging",
+    "date": "May 27, 2025",
+    "description": "Learn how to effectively debug HTML, CSS, and JavaScript using Chrome DevTools.",
+    "link": "#",
+    "icon": "🧰"
+  },
+  {
+    "id": 22,
+    "title": "TypeScript for JavaScript Developers",
+    "date": "May 25, 2025",
+    "description": "Enhance your JavaScript code with static typing using TypeScript.",
+    "link": "#",
+    "icon": "📜"
+  },
+  {
+    "id": 23,
+    "title": "Introduction to RESTful API Design",
+    "date": "May 22, 2025",
+    "description": "Understand the principles of REST and how to design scalable APIs.",
+    "link": "#",
+    "icon": "🌐"
+  },
+  {
+    "id": 24,
+    "title": "Building a Full-Stack App with MERN",
+    "date": "May 20, 2025",
+    "description": "Combine MongoDB, Express, React, and Node.js to build full-stack web apps.",
+    "link": "#",
+    "icon": "🛠"
+  },
+  {
+    "id": 25,
+    "title": "Form Validation in React with Formik",
+    "date": "May 18, 2025",
+    "description": "Learn how to manage and validate forms in React applications using Formik.",
+    "link": "#",
+    "icon": "📥"
+  },
+  {
+    "id": 26,
+    "title": "Animations in React with Framer Motion",
+    "date": "May 16, 2025",
+    "description": "Bring your React components to life with Framer Motion animations.",
+    "link": "#",
+    "icon": "🚀"
+  },
+  {
+    "id": 27,
+    "title": "Markdown Basics for Developers",
+    "date": "May 14, 2025",
+    "description": "Markdown helps format text on GitHub, blogs, and docs. Learn its syntax quickly.",
+    "link": "#",
+    "icon": "📘"
+  },
+  {
+    "id": 28,
+    "title": "Introduction to MongoDB for Beginners",
+    "date": "May 12, 2025",
+    "description": "NoSQL databases like MongoDB are great for flexible data structures.",
+    "link": "#",
+    "icon": "💾"
+  },
+  {
+    "id": 29,
+    "title": "Internationalization (i18n) in React Apps",
+    "date": "May 10, 2025",
+    "description": "Support multiple languages in your React application using libraries like react-i18next.",
+    "link": "#",
+    "icon": "🌍"
+  },
+  {
+    "id": 30,
+    "title": "Securing Express APIs with Middleware",
+    "date": "May 8, 2025",
+    "description": "Use Express middleware functions to add authentication, logging, and error handling.",
+    "link": "#",
+    "icon": "🛡️"
+  }
+]

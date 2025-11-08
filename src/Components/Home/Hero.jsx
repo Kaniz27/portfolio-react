@@ -1,0 +1,85 @@
+import React from "react";
+import { FaLinkedinIn, FaGithub, FaTwitter, FaFacebookF } from "react-icons/fa";
+import kanizimage from "../../assets/kaniz.jpg";
+
+const Hero = () => {
+  return (
+    <div className="w-full min-h-screen bg-gray-900 text-white flex flex-col items-center justify-center py-10">
+      <div className="container mx-auto flex flex-col-reverse md:flex-row items-center justify-between px-6 sm:px-10 md:px-20 gap-10">
+        
+        {/* Text Content */}
+        <div className="w-full md:w-1/2 flex flex-col gap-6 text-center md:text-left">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold leading-snug">
+            Hello, I’m <span className="text-yellow-500">Kanis Fatema</span>
+          </h1>
+
+          {/* Continuous Marquee */}
+          <div className="overflow-hidden whitespace-nowrap bg-gray-800 py-2 rounded">
+            <p className="animate-marquee text-lg sm:text-xl font-semibold text-white px-4">
+              Passionate Frontend Developer & Problem Solver • Creative Coder • Web Enthusiast
+            </p>
+          </div>
+
+          <p className="text-gray-300 text-base sm:text-lg md:text-base leading-relaxed">
+            “I blend logic and creativity to build web apps that work like machines and feel like magic.”
+          </p>
+
+          {/* Buttons */}
+          <div className="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 mt-4">
+            <button className="bg-yellow-500 hover:bg-yellow-400 transition-colors duration-300 px-6 py-2 rounded font-semibold w-48 sm:w-auto">
+              View My Work ➔
+            </button>
+            <button className="border border-white hover:bg-white hover:text-gray-900 transition-colors duration-300 px-6 py-2 rounded font-semibold flex items-center justify-center gap-2 w-48 sm:w-auto">
+              👁 View Resume
+            </button>
+          </div>
+        </div>
+
+        {/* Image & Social Icons */}
+        <div className="w-full md:w-1/2 flex flex-col items-center gap-6">
+          <div className="relative">
+            <img
+              src={kanizimage}
+              alt="Kanis Fatema"
+              className="w-52 h-52 sm:w-60 sm:h-60 md:w-72 md:h-72 rounded-full object-cover border-4 border-yellow-500 shadow-[0_0_20px_#FFD700] hover:scale-105 transition-transform duration-300"
+            />
+          </div>
+
+          {/* Social Icons */}
+          <div className="flex gap-5 sm:gap-6">
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+              <FaLinkedinIn className="text-yellow-500 hover:text-blue-700 text-2xl sm:text-3xl cursor-pointer transition-transform duration-300 hover:scale-125" />
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+              <FaGithub className="text-yellow-500 hover:text-gray-500 text-2xl sm:text-3xl cursor-pointer transition-transform duration-300 hover:scale-125" />
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
+              <FaTwitter className="text-yellow-500 hover:text-sky-400 text-2xl sm:text-3xl cursor-pointer transition-transform duration-300 hover:scale-125" />
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+              <FaFacebookF className="text-yellow-500 hover:text-blue-600 text-2xl sm:text-3xl cursor-pointer transition-transform duration-300 hover:scale-125" />
+            </a>
+          </div>
+        </div>
+      </div>
+
+      {/* Marquee Animation */}
+      <style>
+        {`
+          @keyframes marquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+          }
+
+          .animate-marquee {
+            display: inline-block;
+            padding-left: 100%;
+            animation: marquee 15s linear infinite;
+          }
+        `}
+      </style>
+    </div>
+  );
+};
+
+export default Hero;
