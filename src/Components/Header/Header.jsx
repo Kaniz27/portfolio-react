@@ -16,7 +16,8 @@ const Header = () => {
         {/* Left: Logo */}
         <div className="flex items-center gap-3">
           <div className="w-12 h-12 flex items-center justify-center rounded-full bg-yellow-400 text-black text-2xl shadow-md hover:scale-105 transition-transform">
-            <FaCode />
+            
+            KF
           </div>
           <h1 className="text-xl font-bold">Kanis Fatema</h1>
         </div>

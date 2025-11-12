@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "title": "Nest Website",
+    "subtitle": "Portfolio / Landing Page",
+    "description": "A modern, responsive landing page showcasing Nest website features and services.",
+    "tech": ["React", "Tailwind CSS", "DaisyUI", "Vite"],
+    "image": "https://s3.envato.com/files/368892081/Nest_Preview/01_nest.__large_preview.png",
+    "github": "https://github.com/Kaniz27",
+    "live": "https://nest-website.surge.sh/"
+  },
+  {
+    "id": 2,
+    "title": "Grocify",
+    "subtitle": "Grocery e-commerce site",
+    "description": "An online grocery store UI with product listing, cart flow and responsive design.",
+    "tech": ["React", "Tailwind CSS", "Vite"],
+    "image": "https://cdn.dribbble.com/userupload/41327752/file/original-3a56fddc482d71d19e23fa04b7a94df9.jpg?resize=400x0",
+    "github": "https://github.com/Kaniz27",
+    "live": "https://grocify.surge.sh/"
+  },
+  {
+    "id": 3,
+    "title": "Dragon News",
+    "subtitle": "Live breaking news application",
+    "description": "Real-time news portal featuring category filtering, authentication, and dynamic news feeds.",
+    "tech": ["React", "Firebase", "Bootstrap", "Node.js"],
+    "image": "https://web.programming-hero.com/home/_next/image?url=%2Fhome%2Fprojects%2Fdragon-news.png&w=3840&q=75",
+    "github": "https://github.com/Kaniz27",
+    "live": "https://dragon-news-breaking-e83f3.web.app/"
+  },
+  {
+   "id": 4,
+  "title": "Products E-Commerce Site",
+  "subtitle": "Online shopping platform for various products",
+  "description": "A responsive e-commerce website featuring product listings, cart functionality, and checkout system for customers.",
+  "tech": ["React", "Tailwind CSS", "Redux", "Firebase", "Node.js", "Express"],
+  "image": "https://design4users.com/wp-content/uploads/2021/03/ecommerce-design.png",
+  "github": "https://github.com/Kaniz27/products-e-commerce-website",
+  "live": "https://products-e-commerce-site.surge.sh/"
+
+
+  },{
+  "id": 5,
+  "title": "Tour & Travel Website",
+  "subtitle": "Explore and book tours online",
+  "description": "A responsive travel website where users can explore destinations, view packages, and book tours online with interactive UI.",
+  "tech": ["React", "Tailwind CSS", "React Router", "Firebase"],
+  "image": "https://d3h2k7ug3o5pb3.cloudfront.net/image/2020-12-04/adad3a70-3640-11eb-bcbe-7daa1ab28fd4.jpg",
+  "github": "https://github.com/Kaniz27/tour-travel-website",
+  "live": "https://tour-travel-website.surge.sh/"
+}
+
+]
