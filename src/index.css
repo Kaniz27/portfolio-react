@@ -1,1 +1,17 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Satisfy&display=swap');
+
+
+/* ---- Dark Mode Global Styles (Add this to index.css / App.css) ---- */
+.dark-mode {
+  background-color: #1a1a1a !important;
+  color: #f1f1f1 !important;
+}
+
+.dark-mode a {
+  color: #f1f1f1 !important;
+}
+
+.dark-mode nav {
+  background-color: #222 !important;
+}

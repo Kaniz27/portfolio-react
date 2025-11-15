@@ -2,9 +2,11 @@ import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router";
 import { FaLinkedinIn, FaGithub, FaTwitter, FaFacebookF } from "react-icons/fa";
 import kanizimage from "../../assets/kaniz2 (2).jpg";
+import AboutSection from "../About/AboutSection";
+
 
 const Hero = () => {
-  const navigate = useNavigate(); // react-router hook
+  const navigate = useNavigate();
 
   const fullText = "Frontend Developer & Creative UI/UX Designer ";
   const fixedText = "Passionate ";
@@ -14,7 +16,7 @@ const Hero = () => {
   const [deleting, setDeleting] = useState(false);
 
   useEffect(() => {
-    const speed = deleting ? 30 : 100; // delete faster
+    const speed = deleting ? 30 : 100;
     const timer = setTimeout(() => {
       if (!deleting) {
         if (index < fullText.length) {
@@ -36,9 +38,7 @@ const Hero = () => {
     return () => clearTimeout(timer);
   }, [index, deleting]);
 
-  // Button handlers
   const handleViewWork = () => navigate("/projects");
- 
 
   return (
     <div className="w-full min-h-screen bg-gray-900 text-white flex flex-col items-center justify-center py-10">
@@ -46,12 +46,24 @@ const Hero = () => {
         {/* Text Content */}
         <div className="w-full md:w-1/2 flex flex-col gap-6 text-center md:text-left">
           <h1 className="text-3xl sm:text-4xl md:text-7xl font-bold leading-snug">
-            Hello, I’m <span className="text-yellow-500">Kanis Fatema</span>
+            <span style={{ fontSize: "2.5rem" }}>Hello, I’m</span>{" "}
+            <span
+              style={{
+                fontFamily: "'Satisfy', cursive",
+                fontSize: "5rem",
+                color: "#facc15",
+              }}
+            >
+              Kanis Fatema
+            </span>
           </h1>
 
           {/* Animated Marquee */}
-          <div className="overflow-hidden whitespace-nowrap bg-gray-800 py-2 rounded">
-            <p className="text-lg sm:text-xl font-semibold text-white px-4">
+          <div className="overflow-hidden whitespace-nowrap py-0">
+            <p
+              className="text-2xl sm:text-3xl text-white px-0"
+              style={{ fontFamily: "'Satisfy', cursive" }}
+            >
               <span className="text-yellow-500">{fixedText}</span>
               {displayedText}
             </p>
@@ -82,7 +94,7 @@ const Hero = () => {
             <img
               src={kanizimage}
               alt="Kanis Fatema"
-              className="w-52 h-52 sm:w-60 sm:h-60 md:w-72 md:h-72 rounded-full object-cover border-4 border-yellow-500 shadow-[0_0_20px_#FFD700] hover:scale-105 transition-transform duration-300"
+              className="w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 rounded-full object-cover border-4 border-yellow-500 shadow-[0_0_20px_#FFD700] hover:scale-105 transition-transform duration-300"
             />
           </div>
 
@@ -119,6 +131,7 @@ const Hero = () => {
           </div>
         </div>
       </div>
+      
     </div>
   );
 };
