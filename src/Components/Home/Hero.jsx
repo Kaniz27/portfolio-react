@@ -78,7 +78,7 @@ const Hero = () => {
               View My Work ➔
             </button>
             <a
-              href="/Simple Professional CV Resume (1).jpg"
+              href="/CV-Kaniz.jpg"
               target="_blank"
               rel="noopener noreferrer"
               className="border border-white hover:bg-white hover:text-gray-900 transition-colors duration-300 px-6 py-2 rounded font-semibold flex items-center justify-center gap-2 w-48 sm:w-auto"
