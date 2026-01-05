@@ -1,6 +1,9 @@
 @import "tailwindcss";
 @import url('https://fonts.googleapis.com/css2?family=Satisfy&display=swap');
 
+.font-satisfy {
+  font-family: 'Satisfy', cursive;
+}
 
 /* ---- Dark Mode Global Styles (Add this to index.css / App.css) ---- */
 .dark-mode {

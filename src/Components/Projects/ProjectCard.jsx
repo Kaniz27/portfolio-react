@@ -8,7 +8,7 @@ const ProjectCard = () => {
       <div className="max-w-3xl w-full bg-gray-900 text-white rounded-2xl shadow-xl p-10 flex flex-col items-center text-center transform transition-all duration-300 hover:scale-[1.02]">
         
         {/* Heading */}
-        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 text-yellow-400">
+        <h2 className="text-3xl font-satisfy sm:text-4xl md:text-5xl font-bold mb-4 text-yellow-400">
           Have a Project in Mind?
         </h2>
 

@@ -1,6 +1,26 @@
 [
   {
     "id": 1,
+    "title": "Frontliner Dashboard",
+    "subtitle": "Sales & Performance Management System",
+    "description": "A professional dashboard for frontliners to track sales, targets, performance analytics, and reports with role-based access.",
+    "tech": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Redux", "Chart.js"],
+    "image": "/Capture1.PNG",
+    "github": "https://github.com/Kaniz27/frontliner-dashboard",
+    "live": "https://frontliner-dashboard.vercel.app/"
+  },
+  {
+    "id": 2,
+    "title": "Movie Ticket Booking",
+    "subtitle": "Online cinema ticket booking platform",
+    "description": "A movie ticket booking application with movie listing, seat selection, showtime scheduling, and booking confirmation.",
+    "tech": ["React", "Tailwind CSS", "Redux", "Firebase", "Node.js"],
+    "image": "/Capture.PNG",
+    "github": "https://github.com/Kaniz27/movie-ticket-booking",
+    "live": "https://movie-ticket-booking.surge.sh/"
+  },
+  {
+    "id": 3,
     "title": "Nest Website",
     "subtitle": "Portfolio / Landing Page",
     "description": "A modern, responsive landing page showcasing Nest website features and services.",
@@ -10,7 +30,7 @@
     "live": "https://nest-website.surge.sh/"
   },
   {
-    "id": 2,
+    "id": 4,
     "title": "Grocify",
     "subtitle": "Grocery e-commerce site",
     "description": "An online grocery store UI with product listing, cart flow and responsive design.",
@@ -20,7 +40,7 @@
     "live": "https://grocify.surge.sh/"
   },
   {
-    "id": 3,
+    "id": 5,
     "title": "Dragon News",
     "subtitle": "Live breaking news application",
     "description": "Real-time news portal featuring category filtering, authentication, and dynamic news feeds.",
@@ -30,25 +50,23 @@
     "live": "https://dragon-news-breaking-e83f3.web.app/"
   },
   {
-   "id": 4,
-  "title": "Products E-Commerce Site",
-  "subtitle": "Online shopping platform for various products",
-  "description": "A responsive e-commerce website featuring product listings, cart functionality, and checkout system for customers.",
-  "tech": ["React", "Tailwind CSS", "Redux", "Firebase", "Node.js", "Express"],
-  "image": "https://design4users.com/wp-content/uploads/2021/03/ecommerce-design.png",
-  "github": "https://github.com/Kaniz27/products-e-commerce-website",
-  "live": "https://products-e-commerce-site.surge.sh/"
-
-
-  },{
-  "id": 5,
-  "title": "Tour & Travel Website",
-  "subtitle": "Explore and book tours online",
-  "description": "A responsive travel website where users can explore destinations, view packages, and book tours online with interactive UI.",
-  "tech": ["React", "Tailwind CSS", "React Router", "Firebase"],
-  "image": "https://d3h2k7ug3o5pb3.cloudfront.net/image/2020-12-04/adad3a70-3640-11eb-bcbe-7daa1ab28fd4.jpg",
-  "github": "https://github.com/Kaniz27/tour-travel-website",
-  "live": "https://tour-travel-website.surge.sh/"
-}
-
+    "id": 6,
+    "title": "Products E-Commerce Site",
+    "subtitle": "Online shopping platform for various products",
+    "description": "A responsive e-commerce website featuring product listings, cart functionality, and checkout system for customers.",
+    "tech": ["React", "Tailwind CSS", "Redux", "Firebase", "Node.js", "Express"],
+    "image": "https://design4users.com/wp-content/uploads/2021/03/ecommerce-design.png",
+    "github": "https://github.com/Kaniz27/products-e-commerce-website",
+    "live": "https://products-e-commerce-site.surge.sh/"
+  },
+  {
+    "id": 7,
+    "title": "Tour & Travel Website",
+    "subtitle": "Explore and book tours online",
+    "description": "A responsive travel website where users can explore destinations, view packages, and book tours online with interactive UI.",
+    "tech": ["React", "Tailwind CSS", "React Router", "Firebase"],
+    "image": "https://d3h2k7ug3o5pb3.cloudfront.net/image/2020-12-04/adad3a70-3640-11eb-bcbe-7daa1ab28fd4.jpg",
+    "github": "https://github.com/Kaniz27/tour-travel-website",
+    "live": "https://tour-travel-website.surge.sh/"
+  }
 ]

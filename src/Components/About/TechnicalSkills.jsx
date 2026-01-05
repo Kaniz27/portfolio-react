@@ -8,7 +8,7 @@ const skills = [
   { name: "React", percent: 90 },
   { name: "Firebase", percent: 95 },
   { name: "Tailwind CSS", percent: 95 },
-  { name: "Node.js", percent: 95 },
+  { name: "Next.js", percent: 95 },
   { name: "Express.js", percent: 95 },
   
 ];
@@ -22,7 +22,7 @@ const TechnicalSkills = () => {
   return (
     <section className="px-10 py-16 bg-black text-white">
       {/* Heading */}
-      <h2 className="text-4xl font-bold text-yellow-400 text-center mb-4">
+      <h2 className="text-4xl font-bold  font-satisfy text-yellow-400 text-center mb-4">
         Technical Skills
       </h2>
       <p className="text-center text-gray-300 mb-12">

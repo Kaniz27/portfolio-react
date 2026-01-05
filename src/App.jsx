@@ -2,6 +2,7 @@ import Navbar from "./Components/Navbar/Navbar"
 
 
 
+
 function App() {
  
 
@@ -9,6 +10,7 @@ function App() {
     <>
       
      <Navbar></Navbar>
+    
       
     </>
   )

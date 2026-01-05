@@ -9,7 +9,7 @@ import {
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-900 text-white px-6 sm:px-10 md:px-16 py-12">
+    <footer className="bg-[#3c3c3c] text-white px-6 sm:px-10 md:px-16 py-12">
       {/* 4 Section Layout */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
 

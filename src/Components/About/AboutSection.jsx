@@ -42,7 +42,7 @@ const AboutSection = () => {
           <p className="text-gray-300 text-base sm:text-lg md:text-[16px] leading-relaxed">
             My web development journey started as a curiosity for creating
             things online. Over time, I explored HTML, CSS, and JavaScript,
-            gradually moving to modern frameworks like React and Vue.
+            gradually moving to modern frameworks like React and Next.
           </p>
 
           <p className="text-gray-300 text-base sm:text-lg md:text-[16px] leading-relaxed">

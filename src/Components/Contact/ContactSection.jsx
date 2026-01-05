@@ -1,4 +1,4 @@
-// ContactSection.jsx
+
 import React, { useState } from "react";
 import { FaFacebookF, FaTwitter, FaInstagram, FaLinkedinIn } from "react-icons/fa";
 
@@ -16,7 +16,7 @@ const ContactSection = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // এখানে তুমি backend API কল করতে পারো বা শুধু alert দেখাতে পারো
+   
     alert(`Thank you, ${formData.name}! Your message has been sent.`);
     setFormData({ name: "", email: "", subject: "", message: "" });
   };
@@ -36,7 +36,7 @@ const ContactSection = () => {
 
           <div className="mb-4">
             <p className="font-semibold text-yellow-400">Email:</p>
-            <p className="text-gray-300">kanis@example.com</p>
+            <p className="text-gray-300">kanisfatematuly40@gmail.com</p>
           </div>
 
           <div className="mb-4">

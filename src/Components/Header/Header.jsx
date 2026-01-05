@@ -1,14 +1,13 @@
 import React, { useState } from "react";
 import { NavLink } from "react-router"; 
-import { FaGear, FaBars, FaCode } from "react-icons/fa6";
+import { FaBars } from "react-icons/fa6";
 import { FaTimes } from "react-icons/fa"; 
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [darkMode, setDarkMode] = useState(true); // <-- NEW STATE
+  const [darkMode, setDarkMode] = useState(true);
 
   const handleMenu = () => setMenuOpen(!menuOpen);
-  const toggleTheme = () => setDarkMode(!darkMode); // <-- THEME TOGGLE
 
   return (
     <header
@@ -42,17 +41,15 @@ const Header = () => {
               to={`/${item.toLowerCase()}`}
               className={({ isActive }) =>
                 `px-3 py-1 rounded-md border transition ${
-                  darkMode
-                    ? "border-yellow-400"
-                    : "border-black"
+                  darkMode ? "border-yellow-400" : "border-black"
                 } ${
                   isActive
                     ? darkMode
                       ? "bg-yellow-400 text-black"
                       : "bg-black text-yellow-200"
                     : darkMode
-                      ? "hover:bg-yellow-400 hover:text-black"
-                      : "hover:bg-black hover:text-yellow-200"
+                    ? "hover:bg-yellow-400 hover:text-black"
+                    : "hover:bg-black hover:text-yellow-200"
                 }`
               }
             >
@@ -60,24 +57,22 @@ const Header = () => {
             </NavLink>
           ))}
 
-          {/* Settings Button */}
-          <button
-            onClick={toggleTheme}
-            className={`p-2 rounded-full border transition ${
+          {/* Desktop Contact Button */}
+          <a
+            href="https://wa.me/8801700000000"
+            target="_blank"
+            className={`px-2 py-1 rounded-md font-semibold border transition ${
               darkMode
-                ? "border-yellow-400 hover:bg-yellow-400 hover:text-black"
-                : "border-black hover:bg-black hover:text-yellow-200"
+                ? "bg-gray-700 text-yellow-400 border-yellow-400 hover:bg-gray-600"
+                : "bg-gray-300 text-yellow-600 border-yellow-600 hover:bg-gray-400"
             }`}
           >
-            <FaGear size={18} />
-          </button>
+            Contact Me
+          </a>
         </nav>
 
         {/* Mobile Menu Button */}
-        <button
-          onClick={handleMenu}
-          className="md:hidden"
-        >
+        <button onClick={handleMenu} className="md:hidden">
           {menuOpen ? <FaTimes size={22} /> : <FaBars size={22} />}
         </button>
       </div>
@@ -106,17 +101,19 @@ const Header = () => {
             </NavLink>
           ))}
 
-          {/* Mobile Settings */}
-          <button
-            onClick={toggleTheme}
-            className={
-              darkMode
-                ? "p-2 rounded-full border border-yellow-400 hover:bg-yellow-400 hover:text-black transition"
-                : "p-2 rounded-full border border-black hover:bg-black hover:text-yellow-200 transition"
-            }
-          >
-            <FaGear size={18} />
-          </button>
+          {/* Mobile Contact Button */}
+          <a
+  href="https://wa.me/8801707458796"
+  target="_blank"
+  className={`inline-block text-center px-4 py-2 rounded-md font-semibold border transition ${
+    darkMode
+      ? "bg-gray-700 text-yellow-400 border-yellow-400 hover:bg-gray-600"
+      : "bg-gray-300 text-yellow-600 border-yellow-600 hover:bg-gray-400"
+  }`}
+>
+  Contact Me
+</a>
+
         </div>
       )}
     </header>

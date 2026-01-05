@@ -8,7 +8,7 @@ const WhatIDo = () => {
   const cardData = [
     {
       title: "Frontend Development",
-      skills: "React • Vue • Tailwind CSS",
+      skills: "React • Next • Tailwind CSS",
       icon: <FaReact size={50} className="text-yellow-400 mb-4" />,
     },
     {
@@ -27,7 +27,7 @@ const WhatIDo = () => {
     <section className="px-10 py-16 bg-black text-white">
       {/* Heading */}
       <h2 className="text-4xl font-bold text-center mb-4">
-        <span className="text-yellow-400">What I Do</span> Best
+        <span className="text-yellow-400 font-satisfy">What I Do</span> Best
       </h2>
       <p className="text-center max-w-2xl mx-auto mb-12">
         I work with modern web stacks, crafting top‑tier frontend, backend, and design solutions that delight users and scale with purpose.
